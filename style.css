@@ -1,0 +1,404 @@
+:root {
+  --greenD: green;
+  --greenL: rgb(106, 159, 106);
+  --button: rgb(225, 225, 225);
+  --buttonAc: rgb(250, 176, 39);
+  --Body: rgb(225, 225, 225);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+p {
+  font-weight: 600;
+}
+
+body {
+  background-color: var(--Body);
+  display: grid;
+  grid-template-rows: 70px 70px 70px 2fr;
+
+  grid-template-columns: 0.5fr 1fr 1fr 1fr 1fr;
+  grid-template-areas: "h h h h h" "n n n n n" "b b b b b" "s p p p a";
+}
+
+header {
+  background: linear-gradient(to right, var(--greenD), var(--greenL));
+  padding: 30px;
+  display: flex;
+  grid-area: h;
+
+  align-items: center;
+  color: white;
+}
+
+#fotoLOGO {
+  width: 30px;
+
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background-color: white;
+  padding: 15px;
+  grid-area: n;
+  box-shadow: 0px 5px 5px gray;
+}
+
+.buttonNav {
+  background-color: var(--button);
+  padding: 7px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 50px;
+  font-weight: 500;
+  border: 0;
+}
+
+.buttonNav:active {
+  background: linear-gradient(to right, rgb(196, 128, 2), var(--buttonAc));
+  color: white;
+}
+
+.buttonNavActive {
+  background: linear-gradient(to right, rgb(196, 128, 2), var(--buttonAc));
+  padding: 7px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 50px;
+  font-weight: 500;
+  border: 0;
+  color: white;
+}
+
+.card {
+  background-color: white;
+  padding: 30px;
+
+
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+  box-shadow: 0 0px 5px gray;
+  gap: 7px;
+}
+
+.precio {
+  font-weight: bold;
+  color: var(--greenD)
+}
+
+.tipo {
+  color: gray;
+  font-size: 200;
+}
+
+.cantidad {
+  color: gray;
+}
+
+#buttonProducto {
+  grid-area: b;
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+
+
+}
+.frase{
+  grid-column: 1/-1;
+  color: gray;
+  font-style: italic;
+}
+
+#frutas {
+  grid-area: p;
+  margin-top: 25px;
+  margin-bottom: 100px;
+  display: grid;
+  gap: 30px;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+#carrito {
+  grid-area: a;
+  position: sticky;
+  margin-top: 25px;
+  top: 0;
+  border-radius: 15px;
+  box-shadow: 0 0px 5px gray;
+  align-self: start;
+  max-height: 100vh;
+  overflow-y: auto;
+  background-color: white;
+
+  margin-right: 10px;
+
+  padding: 30px;
+
+
+}
+
+.modificar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input,
+select {
+  padding: 10px;
+  border-radius: 15px;
+  border: 2px solid gray;
+}
+
+label {
+  color: gray;
+}
+
+.buttonMod,
+.anaProd {
+  border-radius: 15px;
+  color: white;
+  padding: 7px;
+  background: linear-gradient(to right, var(--greenD), var(--greenL));
+  font-size: large;
+}
+
+.buttonElimi {
+  font-size: large;
+  padding: 7px;
+  border-radius: 15px;
+  background-color: red;
+  color: white;
+}
+
+.EleCar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+}
+
+#tituloCar {
+  text-align: center;
+}
+
+#checkout {
+  display: flex;
+
+  padding: 10px;
+  justify-content: center;
+}
+
+#checkout button {
+  width: 170px;
+  padding: 7px;
+  border-radius: 15px;
+  background: linear-gradient(to right, var(--greenD), var(--greenL));
+  font-size: large;
+
+  color: white;
+}
+
+.buttonPR {
+  padding: 7px;
+  background-color: var(--Body);
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 50px;
+  font-weight: 500;
+  color: var(--greenD);
+  border: 3px solid var(--greenD);
+
+
+}
+
+.buttonPR:active {
+  background: linear-gradient(to right, var(--greenD), var(--greenL));
+  color: white;
+}
+
+.buttonPRActive {
+  padding: 7px;
+  background: linear-gradient(to right, var(--greenD), var(--greenL));
+  padding-left: 20px;
+  color: white;
+  padding-right: 20px;
+  border-radius: 50px;
+  font-weight: 500;
+
+  border: 3px solid var(--greenD);
+}
+
+#menos {
+  color: white;
+  background-color: red;
+  width: 30px;
+  border: 0;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+#mas {
+  color: white;
+  width: 30px;
+  background-color: var(--greenD);
+  border: 0;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+#AnadirCarr {
+  background: linear-gradient(to right, var(--greenD), var(--greenL));
+  color: white;
+  border: 0;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 500;
+
+}
+
+.resumen {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-column: 1/-1;
+  gap: 50px;
+
+}
+
+.tableAgr {
+  background-color: white;
+  border-radius: 15px;
+  padding: 20px;
+
+}
+
+.Recaudacion,
+.productoEstrella,
+.totalVentas {
+  background-color: white;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.Recaudacion h2,
+.productoEstrella h2,
+.totalVentas h2 {
+  font-weight: 2500;
+
+
+}
+
+.Recaudacion p,
+.productoEstrella p,
+.totalVentas p {
+
+  color: gray;
+
+}
+
+.tableAgr {
+  grid-column: 1/-1;
+  text-align: center;
+}
+
+td {
+  border-top: 1px solid gray;
+  padding: 5px;
+}
+
+table {
+  width: 100%;
+}
+
+.precioTable {
+  background-color: rgba(0, 128, 0, 0.24);
+  color: green;
+  font-weight: bold;
+  padding: 5px;
+  border-radius: 10px;
+
+}
+
+th p {
+  color: gray;
+}
+
+th {
+  padding: 5px;
+}
+
+.productoEstrella,
+.totalVentas,
+.Recaudacion,
+.tableAgr {
+  box-shadow: 0 0px 5px gray;
+}
+
+.tituloTable {
+  text-align: left;
+
+  margin-bottom: 20px;
+  margin-top: 20px;
+  font-size: large;
+  font-weight: bold;
+}
+
+#resumenG {
+  font-size: large;
+  font-weight: bold;
+}
+
+.x {
+  padding: 5px;
+  background-color: red;
+  font-weight: bold;
+  border: 0 solid;
+  color: white;
+  border-radius: 5px;
+
+}@media (max-width:600px){
+body{
+   grid-template-areas: "h h h h h" "n n n n n" "b b b b b" "a a a a a" "p p p p p" ;
+}
+#frutas{
+ 
+ 
+  margin:0 auto;
+  
+  display: grid;
+  gap: 30px;
+  grid-template-columns: 1fr ;
+
+}
+
+}@media (min-width:601px) and (max-width:1024px){
+body{
+   grid-template-areas: "h h h h h" "n n n n n" "b b b b b" "a a a a a" "p p p p p" ;
+}
+#frutas{
+ 
+ 
+  margin:0 auto;
+  
+  display: grid;
+  gap: 30px;
+  grid-template-columns: 1fr  1fr;
+
+}
+}
